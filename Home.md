@@ -1,1 +1,1 @@
-Welcome to the Smart-Access wiki!
+Welcome to the Smart Access wiki!
