@@ -1,8 +1,6 @@
 # Store [Erratum Solutions]
 ## Erratum Solutions web store. You can purchase items from our store using this app easily
 
-[Direct APK download](https://erratums.com/Downloads/Apps/Products/eStore/eStore.apk)
+[Download from play store](https://play.google.com/store/apps/details?id=com.es.estore)
 
-![](http://erratums.com/eStore/Screenshots/eStore.png)
-
-![](http://erratums.com/eStore/Screenshots/ss1.jpg) ![](http://erratums.com/eStore/Screenshots/ss2.jpg) ![](http://erratums.com/eStore/Screenshots/ss3.jpg)
+![](https://erratums.com/eStore/Screenshots/ss1.jpg) ![](https://erratums.com/eStore/Screenshots/ss2.jpg) ![](https://erratums.com/eStore/Screenshots/ss3.jpg)
