@@ -1,4 +1,4 @@
-[![](https://github.com/Erratums/ESP8266/blob/master/images/logo-large.png)](https://erratums.com)
+[![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/logo-large.png)](https://erratums.com)
 ## Erratum Solutions
 * [Visit our site](https://erratums.com)   
 * [Visit our online store](https://erratums.com/ocart2)
