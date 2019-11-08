@@ -14,11 +14,25 @@
 * There is a unique code for each device, each action. You should contact vendor for that. 
 * Once you got the unique code, use the above url and post the unique code as name `uid`
 * To read the reset the PZEM [energy sensor], you need 1 more parameter `reqType`
+* Once a request is send, you can fetch the device data from url `http://saapp.erratums.com/deviceDetails/PZEM/device_xxx.json`
+* On each request, you will get a **Reference ID** which you can use to match when reading data from server 
+* **Sample Data** `{"Status":"Success","Timestamp":1573153554,"RefID":"001_{5dc46b0d167bf}","Voltage":"236.60","Current":"0.00","Power":"0.00","Energy":"0.00","Frequency":"49.90","PowerFactor":"0.00"}`
 * To read PZEM's status, send `reqType` value as `GETSTATUS`
 * To reset PZEM's energy consumed, send `reqType` value as `RSTENERGY`    
 ### How to use PZEM API
-* Switch on the device [From smart access or using API] 
-* 
+* **Switch on the device** [From smart access or using API] 
+* **Send Reset request** using the API base url, with parameter `uid` and `reqType`       
+
+| uid | reqType |
+|-|-|
+| [your secret code] | RSTENERGY |    
+* **Send Get Status request** using the API base url, with parameter `uid` and `reqType` and confirm the energy value is `0` [in KWH]       
+
+| uid | reqType |
+|-|-|
+| [your secret code] | GETSTATUS |   
+* Later when you need to know the energy consumed, again send a **Get Status request**
+> **Very Important**: Don't forget to call Reset once you switch on the device. 
     
 ***         
 [![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/escs-101-01.png)](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/escs-101-01.png)
