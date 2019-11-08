@@ -1,3 +1,5 @@
+[![](https://github.com/Erratums/ESP8266/blob/master/images/escs-101-02.png)](https://github.com/Erratums/ESP8266/blob/master/images/escs-101-02.png)
+
 # About ESCS-PZEM Modules 
 * This module have a smart switch along with energy sensor [PZEM-004T]
 * Smart Switch works similar to ESSP-101 [Single channel Smart Switch]
@@ -7,9 +9,6 @@
 * You can read the voltage, current, power, energy, frequency and pf using API
      
 # How it works    
-[![](https://github.com/Erratums/ESP8266/blob/master/images/escs-101-02.png)](https://github.com/Erratums/ESP8266/blob/master/images/escs-101-02.png)
-
-## How to use API
 * The base url to control the device is [https://saapp.erratums.com/api.php](https://saapp.erratums.com/api.php)
 * There is a unique code for each device, each action. You should contact vendor for that. 
 * Once you got the unique code, use the above url and post the unique code as name `uid`
