@@ -10,12 +10,15 @@
 [![](https://github.com/Erratums/ESP8266/blob/master/images/escs-101-02.png)](https://github.com/Erratums/ESP8266/blob/master/images/escs-101-02.png)
 
 ## How to use API
-* The base url o control the device is [https://saapp.erratums.com/api.php](https://saapp.erratums.com/api.php)
+* The base url to control the device is [https://saapp.erratums.com/api.php](https://saapp.erratums.com/api.php)
 * There is a unique code for each device, each action. You should contact vendor for that. 
 * Once you got the unique code, use the above url and post the unique code as name `uid`
 * To read the reset the PZEM [energy sensor], you need 1 more parameter `reqType`
-* To read PZEM status, send `reqType` value as `GETSTATUS`
-* To reset PZEM energy consumed, send `reqType` value as `RSTENERGY`
-
+* To read PZEM's status, send `reqType` value as `GETSTATUS`
+* To reset PZEM's energy consumed, send `reqType` value as `RSTENERGY`    
+### How to use PZEM API
+* Switch on the device [From smart access or using API] 
+* 
     
+***         
 [![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/escs-101-01.png)](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/escs-101-01.png)
